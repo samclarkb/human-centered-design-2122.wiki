@@ -5,4 +5,31 @@ Een screen reader maakt het mogelijk dat blinde/slecht ziende mensen het web kun
 
 Zo zijn er nog talloze voorbeelden die ik hoogstwaarschijnlijk de aankomende drie weken ga tegen komen.
 
+Vanwege de vage opdrachtomschrijving liep ik de eerste dag een beetje vast. De opdrachtomschrijving mist naar mijn idee veel informatie waardoor ik niet echt weet waar ik moet beginnen. Koop gaf zelf aan dat het voor nu handig is om een aantal vragen op te stellen die ik morgen aan Larissa kan voorleggen.
+
+vragenlijst:
+- Hoe ziet jouw trainingsprogramma eruit?
+- Wat is voor jouw het belangrijkst tijdens het gebruik van een screen reader?
+- 
+- 
+
+Ik vandaag nog wel een tabel gemaakt en getest met een screen reader. Het werken met een screen reader viel me zwaar tegen en als ik eerlijk ben weet ik nog steeds niet hoe het precies werkt. th staat voor 'table head' en td staat voor 'table data'. Ik heb een scope aan de th's toegevoegd, zodat de screen reader herkent welke td bij welke th hoort. Dit maakt voor de gebruiker duidelijk bij welk onderwerp een bepaalde td hoort.
+
+``` js
+<table>
+	<tr>
+		<th scope="col">Oefening:</th>
+		<th scope="col">herhalingen:</th>
+		<th scope="col">Series:</th>
+		<th scope="col">gewicht:</th>
+	</tr>
+	<tr>
+		<td>Push up</td>
+		<td>15 keer</td>
+		<td>3 keer</td>
+		<td>lichaamsgewicht</td>
+	</tr>
+</table>
+```
+
 https://axesslab.com/what-is-a-screen-reader/

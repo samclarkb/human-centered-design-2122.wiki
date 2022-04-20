@@ -10,8 +10,7 @@ Vanwege de vage opdrachtomschrijving liep ik de eerste dag een beetje vast. De o
 vragenlijst:
 - Hoe ziet jouw trainingsprogramma eruit?
 - Wat is voor jouw het belangrijkst tijdens het gebruik van een screen reader?
-- 
-- 
+- Van welke informatie moet het trainingsprogramma voorzien?
 
 Ik vandaag nog wel een tabel gemaakt en getest met een screen reader. Het werken met een screen reader viel me zwaar tegen en als ik eerlijk ben weet ik nog steeds niet hoe het precies werkt. th staat voor 'table head' en td staat voor 'table data'. Ik heb een scope aan de th's toegevoegd, zodat de screen reader herkent welke td bij welke th hoort. Dit maakt voor de gebruiker duidelijk bij welk onderwerp een bepaalde td hoort.
 

@@ -31,4 +31,27 @@ Ik vandaag nog wel een tabel gemaakt en getest met een screen reader. Het werken
 </table>
 ```
 
+Nu de tabel stond was het tijd om het te gaan testen met de screen reader. Dit is by far de meest frustrerende ervaring die ik heb gehad op het web. Na veel gezocht en geprobeerd te hebben ben ik er nog steeds niet achter hoe ik met mijn de screen reader bij de tabel kom. Ik ga vandaag aan Larissa vragen of zij mij kan uitleggen hoe ik dit moet doen.
+
+Ik ben wel één of twee keer 'per ongeluk' in de tabel gekomen met de screen reader. Toen viel mij op dat het niet duidelijk was welke data bij welke oefening hoort. Dit heb ik opgelost door van iedere oefening een th te maken en hieraan een scope = row mee te geven. Zo is het voor de gebruiker duidelijk welke data hoort bij welke oefening.
+
+``` js
+<table>
+	<tr>
+		<th scope="col">Oefening:</th>
+		<th scope="col">herhalingen:</th>
+		<th scope="col">Series:</th>
+		<th scope="col">gewicht:</th>
+	</tr>
+	<tr>
+		<th scope="row">Push up</th>
+		<td>15 keer</td>
+		<td>3 keer</td>
+		<td>lichaamsgewicht</td>
+	</tr>
+</table>
+```
+
+Nu heb ik voornamelijk heel veel vragen en weet ik niet zo goed wat ik moet doen. ik denk dat het verstandig is om te wachten op Larissa en dan kennis te maken.
+
 https://axesslab.com/what-is-a-screen-reader/

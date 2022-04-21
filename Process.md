@@ -54,4 +54,32 @@ Ik ben wel één of twee keer 'per ongeluk' in de tabel gekomen met de screen re
 
 Nu heb ik voornamelijk heel veel vragen en weet ik niet zo goed wat ik moet doen. ik denk dat het verstandig is om te wachten op Larissa en dan kennis te maken.
 
+Larissa (kennismaking/test 1) notities:
+
+- Visuele aspecten implementeren. Kan als fijn ervaren worden
+- Kan met screen reader alles bedienen in principe
+- Gebruikt uitsluitend de screen reader
+- Normaal font gebruiken (zo simpel mogelijk)
+- 6 keer in de week sporten tijdens trainingsperiode (soms 2 x per dag)
+- Voornamelijk baan training en kracht training 
+- Training peeks
+- Week micro details uitschrijven
+- Input geen behoefte aan
+- Maandag en donderdag krachttraining 
+- Na afloop van training opschrijven wat je hebt gedaan 
+- Erg praktisch gericht
+- Jaar kalender is behoefte naar
+- Oranje lievelingskleur
+- JAWS screen reader 
+- Claire als stem
+- Nederlands
+- Alles groot maken, grote font size gebruiken
+- Niet te veel tegelijkertijd 
+- Vooral a of buttons gebruiken 
+- Tab index gebruiken 
+
+De kennismaking/eerste test was erg nuttig en interessant. Het is mij veel duidelijker wat Larissa haar behoeftes zijn. Ik heb tijdens het testen aantekeningen gemaakt, zodat ik hier naar kan kijken tijdens het ontwikkelen van de applicatie voor Larissa. het was ook er interessant om te zien hoe zij navigeert op het web. Je ziet, zelfs na al haar ervaring, dat ze redelijk veel struggled om bepaalde dingen te vinden. Dit heeft mij wel extra gemotiveerd om een bruikbare app te maken voor Larissa.
+
+Volgende week ga ik aan de slag met alles wat ik heb meegenomen uit deze meeting.
+
 https://axesslab.com/what-is-a-screen-reader/

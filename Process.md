@@ -82,4 +82,3 @@ De kennismaking/eerste test was erg nuttig en interessant. Het is mij veel duide
 
 Volgende week ga ik aan de slag met alles wat ik heb meegenomen uit deze meeting.
 
-https://axesslab.com/what-is-a-screen-reader/

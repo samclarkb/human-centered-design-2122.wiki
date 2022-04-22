@@ -82,3 +82,15 @@ De kennismaking/eerste test was erg nuttig en interessant. Het is mij veel duide
 
 Volgende week ga ik aan de slag met alles wat ik heb meegenomen uit deze meeting.
 
+Op basis van alle feedback die ik gekregen heb tijdens de test, heb ik de structuur van de app geschetst. Op het eerste scherm krijgt Larissa de keuze uit een jaartal en een maand. Wanneer Larissa een keuze heeft gemaakt komt ze op de tweede pagina.
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi1.png' width='300px' />
+
+Het tweede scherm 
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi2.png' width='300px' />
+
+Op deze pagina Ziet Larissa het uitgeschreven trainings
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi3.png' width='300px' />
+

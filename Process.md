@@ -94,3 +94,19 @@ Op deze pagina ziet Larissa het uitgeschreven trainingsprogramma van die specifi
 
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi3.png' width='300px' />
 
+### Week 2
+
+Op koningsdag was ik vrij en die dag daarna was ik redelijk brak, dus ik heb deze week weinig aan HCD gewerkt. Ik heb mijn applicatie gelukkig wel kunnen testen met Larissa. Uit deze test zijn weer wat bevindingen gekomen:
+- recente datum beginnen 
+- Lang aanpassen
+- Meer contrast 
+- Tabel werkt niet col=row
+- Terug navigatie 
+- Zoekfunctie specifi
+- Grapjes maken via de screenreader 
+- Grap aan de hand van hoeveel ze heeft gedaan
+
+### Vakantie week
+
+Omdat ik vorige week weinig aan HCD heb gewerkt, heb ik het een en ander in de vakantie gedaan.
+

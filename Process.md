@@ -137,3 +137,4 @@ Tijdens het bekijken van het beoordelingsformulier kwam ik erachter dat ik nog n
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/nonsense.png' width='600px'/>
 
 
+

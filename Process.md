@@ -130,3 +130,5 @@ const saveFormInput = () => {
 }
 ```
 
+Wanner ik input.value.lenght log naar de console geeft hij undefined aan. Ik heb geen idee waarom.
+

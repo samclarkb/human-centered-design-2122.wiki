@@ -140,5 +140,15 @@ Larissa gaf ook aan terug te willen kunnen naar de vorige pagina. Ik heb dit toe
 
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/backButton.png' width='600px'/>
 
+Added more nonsense:
+
+Larissa ziet dit natuurlijk nauwelijks tot niet, maar ik denk dat ze de humor ervan zeker kan waarderen. Het uiterlijk van de back button heb ik compleet veranderd. De letters staan ver uit elkaar, het woord staat op zijn kop, het staat ergens random op de pagina en het is bijna onzichtbaar. Daarnaast roteert de knop als een malle wanneer je erop focust.
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/backButton2.0.png' width='600px'/>
+
+Zodra je focust op de resultaten van de input, wordt de tekst daarvan onzichtbaar gemaakt. Voor Larissa maakt dit natuurlijk niet uit.
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/resultsBlur.png' width='600px'/>
+
 
 

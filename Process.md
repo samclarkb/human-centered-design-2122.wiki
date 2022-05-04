@@ -84,15 +84,15 @@ Volgende week ga ik aan de slag met alles wat ik heb meegenomen uit deze meeting
 
 Op basis van alle feedback die ik gekregen heb tijdens de test, heb ik de structuur van de app geschetst. Op het eerste scherm krijgt Larissa de keuze uit een jaartal en een maand. Wanneer Larissa een keuze heeft gemaakt komt ze op de tweede pagina.
 
-<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi1.png' width='300px' />
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/lowFi1.png' width='300px' />
 
 Op dit scherm kan Larissa kiezen uit een specifieke dag. Door op een specifieke dag te klikken wordt Larissa geleidt naar een detail pagina van die dag.
 
-<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi2.png' width='300px' />
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/lowFi2.png' width='300px' />
 
 Op deze pagina ziet Larissa het uitgeschreven trainingsprogramma van die specifieke dag.
 
-<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/lowFi3.png' width='300px' />
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/lowFi3.png' width='300px' />
 
 ### Week 2
 
@@ -130,5 +130,10 @@ const saveFormInput = () => {
 }
 ```
 
-Wanner ik input.value.lenght log naar de console geeft hij undefined aan. Ik heb geen idee waarom.
+Wanner ik input.value.lenght log naar de console geeft hij undefined aan. Ik heb geen idee waarom. Ik ben hier in de vakantie helaas niet uitgekomen. Ik parkeer dit probleem even en ik vraag om hulp zodra ik weer op school ben.
+
+Tijdens het bekijken van het beoordelingsformulier kwam ik erachter dat ik nog niet echt 'nonsense' heb toegevoegd aan de applicatie. Ik ben op het idee gekomen om mijn CSS to the rescue toe te voegen aan de resultaten pagina. Dit is natuurlijk nonsense, omdat Larissa dit nauwelijks of niet zal zien. 
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/nonsense.png' width='600px'/>
+
 

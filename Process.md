@@ -150,5 +150,16 @@ Zodra je focust op de resultaten van de input, wordt de tekst daarvan onzichtbaa
 
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/resultsBlur.png' width='600px'/>
 
+Larissa gaf tijdens de vorige test ook aan dat ze het fijn zou vinden om vanuit de home pagina gelijk naar een specifieke datum te navigeren. Dit heb ik toegepast door bovenaan de pagina een formulier toe te voegen waar Larissa naar een specifieke datum kan navigeren.
+
+``` html
+<form action="day.html">
+	<label tabindex="0" for="specific">Navigeer naar een spcifieke datum</label>
+	<input required name="specific" type="date" />
+	<button type="submit">zoek</button>
+</form>
+
+```
+
 
 

@@ -136,5 +136,9 @@ Tijdens het bekijken van het beoordelingsformulier kwam ik erachter dat ik nog n
 
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/nonsense.png' width='600px'/>
 
+Larissa gaf ook aan terug te willen kunnen naar de vorige pagina. Ik heb dit toegepast door back buttons toe te passen op iedere pagina behalve op index.html. Om het principe ignore conventions nog verder uit te breiden heb ik de back button onderaan de pagina gezet. Daarbuiten denk ik ook dat het Larissa goed zal doen. Larissa komt natuurlijk voor bepaalde content op een pagina, dus is het naar mijn mening niet logisch om de back button bovenaan te zetten.
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/backButton.png' width='600px'/>
+
 
 

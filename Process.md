@@ -110,3 +110,23 @@ Op koningsdag was ik vrij en die dag daarna was ik redelijk brak, dus ik heb dez
 
 Omdat ik vorige week weinig aan HCD heb gewerkt, heb ik het een en ander in de vakantie gedaan.
 
+Ik heb vorige week het idee bedacht om op basis van de input van Larissa, een bericht te laten afspelen. Omdat Larissa vol met humor zit, leek mijn dit een leuk idee. Ik schat Larissa in dat zij wel tegen wat hardere grapjes kan. De onderstaande code leek voor mij erg logisch, maar helaas gebeurt er vrij weinig. Hij reageert niet op de ingevoerde input, hij voert constant het laatste statement uit
+
+```js
+const saveFormInput = () => {
+	let input = document.getElementById('input')
+	if (input.value.lenght > 10) {
+		document.getElementById('result').textContent =
+			'Notities van training: ' + input.value + ' Larissa, je had beter thuis kunnen blijven'
+	} else if (input.value.lenght > 20) {
+		document.getElementById('result').textContent =
+			'Notities van training: ' +
+			input.value +
+			' Larissa, zo komt die tweede gouden plak er niet hoor'
+	} else {
+		document.getElementById('result').textContent =
+			'Notities van training: ' + input.value + ' Dit lijkt er meer op'
+	}
+}
+```
+

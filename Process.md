@@ -194,7 +194,12 @@ const saveFormInput = () => {
 ```
 
 Bevindingen final test:
-- 
+- zowel terugknop naar home als naar de maand op de pagina van een specifieke dag
+- Radio buttons op de home pagina veranderen naar a elementen, zodat het navigeren makkelijker gaat 
+- Op de home pagina de twee verschillende filters beter onderscheiden
+- De tabel zo maken dat Larissa weet welke dag ze geselecteerd heeft
+
+ps: Ze vond het grapje op basis van haar ingevoerde tekst erg grappig
 
 
 

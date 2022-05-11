@@ -161,5 +161,15 @@ Larissa gaf tijdens de vorige test ook aan dat ze het fijn zou vinden om vanuit 
 
 ```
 
+### Week 3
+Dit is de laatste week van het project. De test is deze week ook op woensdag in plaats van op donderdag. Woensdag zal mijn focus liggen om de laatste dingetjes toe te voegen voor de laatste test met Larissa. Donderdag zal ik de tijd nemen om van de bevindingen een rapport/advies te schrijven.
+
+Lotte (klasgenoot) wees mij erop dat Larissa het fijn vind als zij gelijk naar haar ingevoerde tekst wordt genavigeerd, wanneer zij iets in het textarea heeft geschreven. Ik heb de focus method toegevoegd aan het element waar Larissa naar genavigeerd wil worden. Ik heb dit toegepast binnen de click eventListener, zodat wanneer Larissa klikt op _opslaan_ ze genavigeerd wordt naar de tekst.
+
+```js
+feedback.focus()
+```
+
+
 
 

@@ -170,6 +170,29 @@ Lotte (klasgenoot) wees mij erop dat Larissa het fijn vind als zij gelijk naar h
 feedback.focus()
 ```
 
+Ik ben vandaag (woensdag) naar Daan gelopen om te vragen of hij mij kon helpen met de functie waar ik in de vakantie niet uitkwam. Blijkbaar had ik length verkeerd geschreven, Ik schreef lenght in plaats van length. Redelijk dom, maar ik ben blij dat de functie het nu doet. Wanneer Larissa minder dan 75 characters invoert, wordt Larissa meteen geleid naar de tekst 'Larissa, je had deze dag beter thuis kunnen blijven'. Wanneer Larissa tussen de 75 en 150 characters invoert, wordt Larissa geleid naar de tekst 'Larissa, zo komt die tweede gouden plak er niet hoor'. En heeft Larissa meer dan 150 characters ingevoerd, dan wordt ze geleid naar 'De resultaten zijn nog niet om naar huis te schrijven, maar het is meer dan ik gewend ben van je'
+
+```js
+const saveFormInput = () => {
+	let input = document.getElementById('input')
+	let resultaten = document.getElementById('result')
+	let feedback = document.getElementById('feedback')
+
+	if (input.value.length > 0 && input.value.length < 75) {
+		feedback.textContent = ' Larissa, je had deze dag beter thuis kunnen blijven '
+		resultaten.textContent = input.value
+	} else if (input.value.length > 75 && input.value.length < 150) {
+		feedback.textContent = ' Larissa, zo komt die tweede gouden plak er niet hoor'
+		resultaten.textContent = input.value
+	} else {
+		feedback.textContent =
+			' De resultaten zijn nog niet om naar huis te schrijven, maar het is meer dan ik gewend ben van je '
+		resultaten.textContent = input.value
+	}
+	feedback.focus()
+}
+```
+
 
 
 

@@ -209,9 +209,7 @@ Ik merkte dat Larissa de draad soms een beetje kwijt was op de home pagina. Dit 
 
 <img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/context.png' width='650px' />
 
-Tot slot heb ik het tabel ook wat aangepast. 
-
-Na wat onderzoek 
+Tot slot heb ik het tabel. Tijdens het testen kreeg Larissa niet te horen op welke kolom zij zich bevond. Dit vond ik apart, omdat ik wel een scope op de th elementen had toegevoegd. Scope zorgt ervoor dat de screenreader voorleest op welke kolom en/of rij de gebruiker zich bevindt. Na het kijken van een filmpje van Leonie Watson over accessibility kwam ik erachter dat je binnen een tabel de alt, option en de pijltjes toetsen moet gebruiken om de juiste data te horen te krijgen. Dit komt doordat je op een td element niet kunt tabben. Na het kijken van het filmpje heb ik het tabel getest met de alt, option en pijltjes toetsen en toen werkte het tabel naar behoren. Ik heb boven het tabel gezet dat Larissa deze toetsen moet gebruiken om te kunnen navigeren binnen het tabel.
 
 
 

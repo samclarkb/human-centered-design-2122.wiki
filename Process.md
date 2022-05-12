@@ -201,6 +201,19 @@ Bevindingen final test:
 
 ps: Ze vond het grapje op basis van haar ingevoerde tekst erg grappig
 
+Omdat ik na de laatste test nog een volledige dag had om eraan te werken, heb ik alle vier de opmerkingen van Larissa verwerkt in het eindproduct. Ik ben begonnen met het toevoegen van een extra terugknop op de pagina waar Larissa haar trainingsresultaten kan terugkijken en invullen. Ik heb simpelweg een extra a toegevoegd die beschikt over een href link die naar de home pagina navigeert.
+
+Vervolgens heb ik op de home pagina alle radio buttons vervangen door a elementen. Larissa gaf aan tijdens de test dat ze het verwarrend vind om binnen met te pijltjes te navigeren. Daar geef ik haar groot gelijk in, zeker als je nagaat dat de rest van de app te navigeren valt met de tab toets. Dit is de reden waarom ik de radio buttons heb vervangen met a elementen.
+
+Ik merkte dat Larissa de draad soms een beetje kwijt was op de home pagina. Dit kwam doordat er erg weinig context werd gegeven op de home pagina. Ik heb geprobeerd om meer context te geven door middel van tekst.
+
+<img src='https://github.com/samclarkb/human-centered-design-2122/blob/main/images/context.png' width='650px' />
+
+Tot slot heb ik het tabel ook wat aangepast. 
+
+Na wat onderzoek 
+
+
 
 
 

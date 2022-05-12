@@ -193,7 +193,7 @@ const saveFormInput = () => {
 }
 ```
 
-Bevindingen final test:
+Bevindingen finale test:
 - zowel terugknop naar home als naar de maand op de pagina van een specifieke dag
 - Radio buttons op de home pagina veranderen naar a elementen, zodat het navigeren makkelijker gaat 
 - Op de home pagina de twee verschillende filters beter onderscheiden
